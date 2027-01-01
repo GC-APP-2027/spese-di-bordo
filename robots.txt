@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gc-app-2027.github.io/spese-di-bordo/sitemap.xml
